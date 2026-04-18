@@ -1,0 +1,14 @@
+# Secret credentials — NEVER commit this
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Database (contains tracking data, not needed in repo)
+*.db
+
+# Virtual environment
+venv/
+.venv/
